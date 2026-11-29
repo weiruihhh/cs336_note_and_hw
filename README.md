@@ -8,7 +8,7 @@
 
 **⭐ 如果这个项目对你有帮助，请您给我一个 Star⭐**
 
-**正在准备第二版笔记以及github pages 网页版**
+**正在准备第二版笔记以及 github pages 网页版，目前网页版已经初步整理好，在 Pages 里可以打开。**
 
 [📖 课程官网](https://stanford-cs336.github.io/spring2025/)
 ---
@@ -61,6 +61,12 @@
 欢迎加入QQ群一起讨论：1039207477
 
 ![CS336 QQ Group](figures/QQ群.jpg)
+
+
+欢迎关注小红书账号，分享 LLM 领域学习见闻。
+
+![小红书](figures/小红书.jpg)
+
 
 ## 📊 项目统计
 
